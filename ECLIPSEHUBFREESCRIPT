@@ -1,6 +1,6 @@
 --[[
     ╔═══════════════════════════════════════╗
-    ║    ASTRAL CONFIGS PREMIUM - V2.0     ║
+    ║    ECLIPSEHUBFREE - V1.0     ║
     ║        Made by: Dataoffset           ║
     ║   Compatible with All Executors      ║
     ║        Mobile Optimized Edition      ║
@@ -1679,11 +1679,11 @@ if FeatureStates.AllShotgun then toggleAllShotgun(true) end
 if FeatureStates.AllSniper then toggleAllSniper(true) end
 
 print("╔═══════════════════════════════════════╗")
-print("║ ASTRAL CONFIGS PREMIUM - LOADED ✓    ║")
+print("║ ECLIPSEHUB FREE - LOADED ✓    ║")
 print("║ Version: 2.0 | Made by: Dataoffset   ║")
 print("║ Mobile Optimized | Press ★ to open!  ║")
 print("║ NEW: Auto Backstab + Loadouts Added  ║")
 print("╚═══════════════════════════════════════╝")
 
 -- Initial load notification
-createNotification("✅ Astral Configs Premium V2.0 Loaded!\nMade by: Dataoffset\nNEW: Auto Backstab + Loadouts!", 5, Color3.fromRGB(138, 43, 226))
+createNotification("✅ ECLIPSEHUBFREE V1.0 Loaded!\nMade by: Dataoffset\nNEW: Auto Backstab + Loadouts!", 5, Color3.fromRGB(138, 43, 226))
